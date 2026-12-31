@@ -4,6 +4,12 @@ Thanks for adding to the library. Every query here is meant to be safe to run by
 
 Read [Read this first](README.md#read-this-first) in the README before you write a query. Most broken queries come from the traps listed there.
 
+## What belongs here
+
+The library is a set of general building blocks that people adapt. Look through [Find a query](README.md#find-a-query) first, and extend or point to an existing query when it already covers the need. Write one reusable query per need, with placeholders, instead of a variant for each scenario, or for each source when one query can cover them all.
+
+A query for one event type is fine when other people can reuse it. Queries tied to one campaign or incident are only for published IOCs and documented events, like the ConnectWise Cloud Backup queries in `ITDR/`. Cite the source in `references`.
+
 ## Template
 
 One query per file, in the folder for its data source. File names are lowercase kebab-case, for example `Fortigate/admin-login-from-external-ip.yaml`. Keep the fields in this order.
